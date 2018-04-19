@@ -27,5 +27,13 @@ python db_explorer.py --json_file <json_file_name> show config_db uuid --type vi
 ```
 python db_explorer.py --json_file <json_file_name> show config_db uuid --type virtual_machine_interface --re ref:virtual_machine:<vm-uuid>
 ```
-
 ***
+* Compare two db json files
+```
+python db_explorer.py --json_file <old_json_file> comp <new_json_file>  all
+python db_explorer.py --json_file <old_json_file> comp <new_json_file>  all -d
+```
+* Compare objects in obj_uuid_table
+```
+python db_explorer.py --json_file <old_json_file> comp <new_json_file>  object <uuid>
+```
