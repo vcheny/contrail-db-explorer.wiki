@@ -1,3 +1,5 @@
+* Contrail-db-explorer uses argcomplete for bash command tab completion. 
+* Note that you should start a new shell after running activate-global-python-argcomplete
 ```
 root@aio51:~# pip install argcomplete
 Downloading/unpacking argcomplete
@@ -21,7 +23,6 @@ config_node                   global_system_config          network_ipam        
 database_node                 global_vrouter_config         network_policy                routing_instance              virtual_ip                    
 discovery_service_assignment  instance_ip                   port_tuple                    routing_policy                virtual_machine
 ```
-
-
+***
 Reference:
 [argcomplete](https://argcomplete.readthedocs.io/en/latest/)
